@@ -60,11 +60,11 @@ namespace studentlist
         }
 
         // Show Names Only
-        private void Names_Click(object sender, RoutedEventArgs e)
-        {
-           var result= students.Select(s=> s.Name).ToList();
-            lstStudents.ItemsSource = result;
-        }
+        //private void Names_Click(object sender, RoutedEventArgs e)
+        //{
+        //   var result= students.Select(s=> s.Name).ToList();
+        //    lstStudents.ItemsSource = result;
+        //}
 
         // Common Display Method using LINQ
         public void showStudents(List <Student> list)
